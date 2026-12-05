@@ -33,15 +33,15 @@
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@types/node": "26.6.6",
-    "@typescript-eslint/eslint-plugin": "8.72.1",
-    "@typescript-eslint/parser": "8.72.1",
+    "@types/node": "26.6.11",
+    "@typescript-eslint/eslint-plugin": "8.74.0",
+    "@typescript-eslint/parser": "8.74.0",
     "@vercel/ncc": "0.45.0",
-    "eslint": "10.14.0",
-    "eslint-config-prettier": "10.1.8",
+    "eslint": "10.16.0",
+    "eslint-config-prettier": "10.1.9",
     "eslint-plugin-prettier": "5.5.7",
-    "globals": "17.14.0",
-    "prettier": "3.9.10",
+    "globals": "17.15.0",
+    "prettier": "3.10.1",
     "typescript": "6.0.3"
   }
 }
